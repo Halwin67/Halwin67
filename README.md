@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Animasi GIF Mata Zaku (Monoeye) -->
-  <img src="https://media.tenor.com/FwKk3hYk3_QAAAAC/zaku-gundam.gif" alt="Zaku Monoeye Animation" width="100%">
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inconsolata&pause=1000&color=F70202&width=435&lines=Bagas+Bima+Pradana)](https://git.io/typing-svg)
   
   # 🔴 [ SYSTEM ONLINE ] MONOEYE ACTIVATED: PILOT BAGAS
 </div>

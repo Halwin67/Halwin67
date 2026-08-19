@@ -38,7 +38,7 @@ Welcome to my digital hangar. I am passionate about building efficient systems, 
 ### 📊 System Diagnostics (GitHub Stats)
 <div align="center">
   <!-- Tema 'tokyonight' memberikan kesan warna neon gelap -->
-  <img src="https://github-readme-stats.vercel.app/api?username=Halwin67&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Pilot Diagnostics">
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJ2d3FvbXQ3bmlsNmY2Yzlid3NlbzFxbGI2aXlleDA4djFtb21jdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/kvNlYaD7Suf1S/giphy.gif">
 </div>
 
 <div align="center">

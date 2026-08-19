@@ -27,7 +27,7 @@ Welcome to my digital hangar. I am passionate about building efficient systems, 
 * **Core Systems (Web Dev):** Next.js, Laravel, PHP, HTML, CSS, JS
 * **Simulation Engines (Game Dev):** Unity, C#
 * **Combat Protocols (Programming):** Java
-* **Data Archives:** MySQL, phpMyAdmin
+* **Data Archives:** MySQL, phpMyAdmin, Supabest
 * **Navigation & Sync:** Git, GitHub
 
 ### 📡 Current Directives

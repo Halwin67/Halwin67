@@ -1,4 +1,4 @@
-<div align="center">
+<div align="">
   <!-- Animasi GIF Mata Zaku -->
   <img src="https://media.tenor.com/FwKk3hYk3_QAAAAC/zaku-gundam.gif" alt="Zaku Monoeye Animation" width="100%">
   

@@ -31,7 +31,7 @@ Welcome to my digital hangar. I am passionate about building efficient systems, 
 ### 📊 System Diagnostics (GitHub Stats)
 <div align="center">
   <!-- Tema 'tokyonight' memberikan kesan warna neon gelap yang cocok dengan tema mecha -->
-  <img src="https://github-readme-stats.vercel.app/api?username=Halwin67&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Pilot Diagnostics">
+  <img src="Downloads\gundam GIF.gif">
 </div>
 
 <div align="center">

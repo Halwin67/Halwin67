@@ -1,20 +1,20 @@
 <div align="center">
-  <!-- Kamu bisa mengganti link gambar di bawah dengan GIF Gundam favoritmu dari Giphy/Tenor -->
-  <img src="https://media.giphy.com/media/HWnjBXXYl5hQc/giphy.gif" alt="Gundam System Startup" width="100%">
+  <!-- Animasi GIF Mata Zaku (Monoeye) -->
+  <img src="https://media.tenor.com/FwKk3hYk3_QAAAAC/zaku-gundam.gif" alt="Zaku Monoeye Animation" width="100%">
   
-  # 🤖 [ SYSTEM ONLINE ] PILOT LOG IN: BAGAS
+  # 🔴 [ SYSTEM ONLINE ] MONOEYE ACTIVATED: PILOT BAGAS
 </div>
 
 ---
 
-### 👨‍🚀 Pilot Information
+### 👨‍🚀 Zeon Pilot Information
 **Classification:** Software Engineering (RPL) Student  
-**Status:** Active  
+**Status:** Combat Ready  
 **Base of Operations:** Indonesia  
 
-> *"The machine is an extension of the pilot."* 
+> *"This is no Zaku, boy! No Zaku!"* 
 
-Welcome to my digital hangar! I am passionate about building efficient systems, developing web applications, and creating immersive virtual worlds.
+Welcome to my digital hangar. I am passionate about building efficient systems, developing web applications, and creating immersive virtual worlds.
 
 ### 🛠️ Mobile Suit Loadout (Tech Stack)
 * **Core Systems (Web Dev):** Laravel, PHP, HTML, CSS
@@ -30,10 +30,10 @@ Welcome to my digital hangar! I am passionate about building efficient systems, 
 
 ### 📊 System Diagnostics (GitHub Stats)
 <div align="center">
-  <!-- Tema 'tokyonight' memberikan kesan warna neon gelap yang cocok dengan tema mecha/cyberpunk -->
+  <!-- Tema 'tokyonight' memberikan kesan warna neon gelap yang cocok dengan tema mecha -->
   <img src="https://github-readme-stats.vercel.app/api?username=Halwin67&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Pilot Diagnostics">
 </div>
 
 <div align="center">
-  <p><i>"Target locked. Ready to launch."</i> 🚀</p>
+  <p><i>"Sieg Zeon! Target locked. Ready to launch."</i> 🚀</p>
 </div>

@@ -24,7 +24,7 @@
 Welcome to my digital hangar. I am passionate about building efficient systems, developing web applications, and creating immersive virtual worlds.
 
 ### 🛠️ Mobile Suit Loadout (Tech Stack)
-* **Core Systems (Web Dev):** Laravel, PHP, HTML, CSS
+* **Core Systems (Web Dev):** Next.js, Laravel, PHP, HTML, CSS, JS
 * **Simulation Engines (Game Dev):** Unity, C#
 * **Combat Protocols (Programming):** Java
 * **Data Archives:** MySQL, phpMyAdmin
